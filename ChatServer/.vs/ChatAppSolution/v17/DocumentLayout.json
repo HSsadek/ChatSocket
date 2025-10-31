@@ -1,0 +1,145 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3293EE5-19D9-423C-97A0-5C63F34A87A6}|ChatServer\\ChatServer.csproj|c:\\users\\90534\\source\\repos\\chatsocketapp\\chatserver\\chatserver\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{B3293EE5-19D9-423C-97A0-5C63F34A87A6}|ChatServer\\ChatServer.csproj|solutionrelative:chatserver\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AE463A-7C61-443E-BF6C-71C9CFEDBABE}|..\\ChatClient\\ChatClient.csproj|c:\\users\\90534\\source\\repos\\chatsocketapp\\chatclient\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AE463A-7C61-443E-BF6C-71C9CFEDBABE}|..\\ChatClient\\ChatClient.csproj|c:\\users\\90534\\source\\repos\\chatsocketapp\\chatclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3293EE5-19D9-423C-97A0-5C63F34A87A6}|ChatServer\\ChatServer.csproj|c:\\users\\90534\\source\\repos\\chatsocketapp\\chatserver\\chatserver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3293EE5-19D9-423C-97A0-5C63F34A87A6}|ChatServer\\ChatServer.csproj|solutionrelative:chatserver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3293EE5-19D9-423C-97A0-5C63F34A87A6}|ChatServer\\ChatServer.csproj|c:\\users\\90534\\source\\repos\\chatsocketapp\\chatserver\\chatserver\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3293EE5-19D9-423C-97A0-5C63F34A87A6}|ChatServer\\ChatServer.csproj|solutionrelative:chatserver\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AE463A-7C61-443E-BF6C-71C9CFEDBABE}|..\\ChatClient\\ChatClient.csproj|c:\\users\\90534\\source\\repos\\chatsocketapp\\chatclient\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4AE463A-7C61-443E-BF6C-71C9CFEDBABE}|..\\ChatClient\\ChatClient.csproj|c:\\users\\90534\\source\\repos\\chatsocketapp\\chatclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 369,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatClient\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ChatClient\\Program.cs",
+              "ToolTip": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatClient\\Program.cs",
+              "RelativeToolTip": "..\\ChatClient\\Program.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAABlwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:37:53.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatClient\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "..\\ChatClient\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatClient\\Form1.Designer.cs",
+              "RelativeToolTip": "..\\ChatClient\\Form1.Designer.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:18:02.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatClient\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\ChatClient\\Form1.cs",
+              "ToolTip": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatClient\\Form1.cs",
+              "RelativeToolTip": "..\\ChatClient\\Form1.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAGkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:17:42.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatServer\\ChatServer\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "ChatServer\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatServer\\ChatServer\\Form1.Designer.cs",
+              "RelativeToolTip": "ChatServer\\Form1.Designer.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:17:14.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatServer\\ChatServer\\Form1.cs",
+              "RelativeDocumentMoniker": "ChatServer\\Form1.cs",
+              "ToolTip": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatServer\\ChatServer\\Form1.cs",
+              "RelativeToolTip": "ChatServer\\Form1.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:16:42.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatClient\\.gitignore",
+              "RelativeDocumentMoniker": "..\\ChatClient\\.gitignore",
+              "ToolTip": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatClient\\.gitignore",
+              "RelativeToolTip": "..\\ChatClient\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-31T10:08:09.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatServer\\ChatServer\\.gitignore",
+              "RelativeDocumentMoniker": "ChatServer\\.gitignore",
+              "ToolTip": "C:\\Users\\90534\\source\\repos\\ChatSocketApp\\ChatServer\\ChatServer\\.gitignore",
+              "RelativeToolTip": "ChatServer\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-31T10:08:48.211Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 219,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
